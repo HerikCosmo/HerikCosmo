@@ -1,6 +1,6 @@
 ## Bem vindo ao meu GitHub!
 
-### Estudante de Engenharia de Software | Desenvolvedor full-stack.
+### Engenheiro de Software | Desenvolvedor full-stack.
 <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HerikCosmo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?count_private=true&username=HerikCosmo&layout=compact&langs_count=16&theme=tokyonight&hide_border=true&bg_color=0d1117&hide=c,hack,shell"/> -->
 
 ### :hammer: Tecnologias:
